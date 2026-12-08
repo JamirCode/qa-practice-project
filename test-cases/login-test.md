@@ -20,3 +20,10 @@ El sistema permite el acceso y muestra la pagina principal del usuario.
 ## Estado
 Not Run
 
+## Negative Test
+
+### Objective
+Verify that the system rejects invalid credentials.
+
+### Expected Result
+The system displays an error message and denies access.
